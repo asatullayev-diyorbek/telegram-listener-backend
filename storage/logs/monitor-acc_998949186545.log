@@ -1,0 +1,30 @@
+[2026-05-31 21:07:11] [INFO] TelegramListener started — listening for incoming messages
+[2026-05-31 21:07:11] [INFO] Dialog cache updated: 3 chats
+Amp\SignalException: SIGTERM received in /Users/w/Desktop/Projects/TelegramListener/backend/vendor/danog/madelineproto/src/Magic.php:312
+Stack trace:
+#0 /Users/w/Desktop/Projects/TelegramListener/backend/vendor/revolt/event-loop/src/EventLoop/Internal/AbstractDriver.php(625): danog\MadelineProto\Magic::{closure:danog\MadelineProto\Magic::start():308}('b', 15)
+#1 [internal function]: Revolt\EventLoop\Internal\AbstractDriver->{closure:Revolt\EventLoop\Internal\AbstractDriver::createCallbackFiber():593}()
+#2 /Users/w/Desktop/Projects/TelegramListener/backend/vendor/revolt/event-loop/src/EventLoop/Internal/AbstractDriver.php(525): Fiber->resume()
+#3 /Users/w/Desktop/Projects/TelegramListener/backend/vendor/revolt/event-loop/src/EventLoop/Internal/AbstractDriver.php(586): Revolt\EventLoop\Internal\AbstractDriver->invokeCallbacks()
+#4 [internal function]: Revolt\EventLoop\Internal\AbstractDriver->{closure:Revolt\EventLoop\Internal\AbstractDriver::createLoopFiber():566}()
+#5 /Users/w/Desktop/Projects/TelegramListener/backend/vendor/revolt/event-loop/src/EventLoop/Internal/AbstractDriver.php(96): Fiber->resume()
+#6 /Users/w/Desktop/Projects/TelegramListener/backend/vendor/revolt/event-loop/src/EventLoop/Internal/DriverSuspension.php(119): Revolt\EventLoop\Internal\AbstractDriver->{closure:Revolt\EventLoop\Internal\AbstractDriver::__construct():90}()
+#7 /Users/w/Desktop/Projects/TelegramListener/backend/vendor/amphp/amp/src/Future.php(251): Revolt\EventLoop\Internal\DriverSuspension->suspend()
+#8 /Users/w/Desktop/Projects/TelegramListener/backend/vendor/danog/madelineproto/src/Wrappers/Loop.php(107): Amp\Future->await()
+#9 /Users/w/Desktop/Projects/TelegramListener/backend/vendor/danog/madelineproto/src/AbstractAPI.php(86): danog\MadelineProto\MTProto->loop()
+#10 /Users/w/Desktop/Projects/TelegramListener/backend/vendor/danog/madelineproto/src/AbstractAPI.php(67): danog\MadelineProto\AbstractAPI->startAndLoopLogic('App\\Handlers\\Te...', true)
+#11 /Users/w/Desktop/Projects/TelegramListener/backend/vendor/danog/madelineproto/src/EventHandler.php(160): danog\MadelineProto\AbstractAPI->startAndLoopInternal('App\\Handlers\\Te...')
+#12 /Users/w/Desktop/Projects/TelegramListener/backend/start.php(79): danog\MadelineProto\EventHandler::startAndLoop('/Users/w/Deskto...', Object(danog\MadelineProto\Settings\Metrics))
+#13 {main}
+
+Next Revolt\EventLoop\UncaughtThrowable: Uncaught Amp\SignalException thrown in event loop error handler danog\MadelineProto\AbstractAPI::{closure:danog\MadelineProto\AbstractAPI::startAndLoopInternal():42} defined in /Users/w/Desktop/Projects/TelegramListener/backend/vendor/danog/madelineproto/src/AbstractAPI.php:42: SIGTERM received in /Users/w/Desktop/Projects/TelegramListener/backend/vendor/revolt/event-loop/src/EventLoop/UncaughtThrowable.php:22
+Stack trace:
+#0 /Users/w/Desktop/Projects/TelegramListener/backend/vendor/revolt/event-loop/src/EventLoop/Internal/AbstractDriver.php(665): Revolt\EventLoop\UncaughtThrowable::throwingErrorHandler(Object(Closure), Object(Amp\SignalException))
+#1 /Users/w/Desktop/Projects/TelegramListener/backend/vendor/revolt/event-loop/src/EventLoop/Internal/DriverSuspension.php(129): Revolt\EventLoop\Internal\AbstractDriver::{closure:{closure:Revolt\EventLoop\Internal\AbstractDriver::createErrorCallback():659}:663}()
+#2 /Users/w/Desktop/Projects/TelegramListener/backend/vendor/amphp/amp/src/Future.php(251): Revolt\EventLoop\Internal\DriverSuspension->suspend()
+#3 /Users/w/Desktop/Projects/TelegramListener/backend/vendor/danog/madelineproto/src/Wrappers/Loop.php(107): Amp\Future->await()
+#4 /Users/w/Desktop/Projects/TelegramListener/backend/vendor/danog/madelineproto/src/AbstractAPI.php(86): danog\MadelineProto\MTProto->loop()
+#5 /Users/w/Desktop/Projects/TelegramListener/backend/vendor/danog/madelineproto/src/AbstractAPI.php(67): danog\MadelineProto\AbstractAPI->startAndLoopLogic('App\\Handlers\\Te...', true)
+#6 /Users/w/Desktop/Projects/TelegramListener/backend/vendor/danog/madelineproto/src/EventHandler.php(160): danog\MadelineProto\AbstractAPI->startAndLoopInternal('App\\Handlers\\Te...')
+#7 /Users/w/Desktop/Projects/TelegramListener/backend/start.php(79): danog\MadelineProto\EventHandler::startAndLoop('/Users/w/Deskto...', Object(danog\MadelineProto\Settings\Metrics))
+#8 {main}

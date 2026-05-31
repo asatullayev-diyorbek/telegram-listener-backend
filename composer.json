@@ -1,0 +1,27 @@
+{
+    "name": "telegram/listener",
+    "description": "Telegram User Monitoring System",
+    "type": "project",
+    "require": {
+        "php": "^8.3",
+        "danog/madelineproto": "^8.0",
+        "vlucas/phpdotenv": "^5.6"
+    },
+    "autoload": {
+        "psr-4": {
+            "App\\": "app/"
+        },
+        "files": [
+            "app/bootstrap.php"
+        ]
+    },
+    "scripts": {
+        "start": "php start.php"
+    },
+    "config": {
+        "optimize-autoloader": true,
+        "allow-plugins": {
+            "danog/madelineproto": true
+        }
+    }
+}

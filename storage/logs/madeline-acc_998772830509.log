@@ -1,0 +1,356 @@
+[37;1;45mLogger:         	MadelineProto 8.7.0[0m
+[37;1;45mLogger:         	Copyright (C) 2016-2026 Daniil Gentili[0m
+[37;1;45mLogger:         	Licensed under AGPLv3[0m
+[37;1;45mLogger:         	https://github.com/danog/MadelineProto[0m
+[37;1;44mLogger:         	MadelineProto can be translated in your language (current translation progress: 0%), go to https://weblate.madelineproto.xyz to contribute with the translation![0m
+[33;1mSerialization:  	MadelineProto is starting, please wait...[0m
+[33;1mSerialization:  	Connected to IPC socket![0m
+[33;1mAPIWrapper:     	Restarting to full instance...[0m
+[33;1mAPIWrapper:     	Restarting to full instance: stopping IPC server...[0m
+[33;1mAPIWrapper:     	Restarting to full instance: reconnecting...[0m
+entry, 8502568040:          	A restart was triggered!
+[33;1mSerialization:  	MadelineProto is starting, please wait...[0m
+[33;1mClientAbstract: 	Disconnected from IPC server![0m
+APIWrapper, 8502568040:     	Shutting down MadelineProto (danog\MadelineProto\API)
+MTProto, 8502568040:        	Will unreference instance
+DataCenterConnection, 8502568040: 	Disconnecting from shared DC 2
+Connection, 8502568040:     	Disconnecting from DC 2.0
+DataCenterConnection, 8502568040: 	Backed up  from DC 2.0
+Connection, 8502568040:     	Disconnected from DC 2.0
+DataCenterConnection, 8502568040: 	Backed up 0, added to 0 existing messages) from DC 2
+MTProto, 8502568040:        	Unreferenced instance
+APIWrapper, 8502568040:     	Prompting final serialization...
+ReadLoop, 8502568040:       	Stopping read loop in DC 2.0 due to reconnect...
+SessionPaths, 8502568040:   	Waiting for exclusive lock of /Users/w/Desktop/Projects/TelegramListener/backend/sessions/acc_998772830509.madeline/safe.php.lock...
+SessionPaths, 8502568040:   	Got exclusive lock of /Users/w/Desktop/Projects/TelegramListener/backend/sessions/acc_998772830509.madeline/safe.php.lock...
+SessionPaths, 8502568040:   	Waiting for exclusive lock of /Users/w/Desktop/Projects/TelegramListener/backend/sessions/acc_998772830509.madeline/lightState.php.lock...
+SessionPaths, 8502568040:   	Got exclusive lock of /Users/w/Desktop/Projects/TelegramListener/backend/sessions/acc_998772830509.madeline/lightState.php.lock...
+APIWrapper, 8502568040:     	Saved session!
+APIWrapper, 8502568040:     	Done final serialization!
+Serialization, 8502568040:  	Unlocking exclusive session lock!
+Serialization, 8502568040:  	Unlocked exclusive session lock!
+MTProto, 8502568040:        	Shutting down MadelineProto (MTProto)
+MTProto, 8502568040:        	Will unreference instance
+DataCenterConnection, 8502568040: 	Disconnecting from shared DC 2
+DataCenterConnection, 8502568040: 	Backed up 0, added to 0 existing messages) from DC 2
+MTProto, 8502568040:        	Unreferenced instance
+MTProto, 8502568040:        	Successfully destroyed MadelineProto
+[33;1mSerialization:  	MadelineProto is starting, please wait...[0m
+[33;1mSerialization:  	It seems like the session is busy.[0m
+[33;1mSerialization:  	Telegram does not support starting multiple instances of the same session, make sure no other instance of the session is running.[0m
+[33;1mSerialization:  	Got exclusive session lock![0m
+[37;1;45mLogger:         	MadelineProto 8.7.0[0m
+[37;1;45mLogger:         	Copyright (C) 2016-2026 Daniil Gentili[0m
+[37;1;45mLogger:         	Licensed under AGPLv3[0m
+[37;1;45mLogger:         	https://github.com/danog/MadelineProto[0m
+[37;1;44mLogger:         	MadelineProto can be translated in your language (current translation progress: 0%), go to https://weblate.madelineproto.xyz to contribute with the translation![0m
+[33;1mSerialization:  	Got exclusive session lock![0m
+[97;2;41mDataCenter, 8502568040:     	Connecting to DC 2[0m
+[33;1mDataCenterConnection, 8502568040: 	Restoring 0 messages to DC 2[0m
+[97;2;41mSession, 8502568040:        	Resetting session in DC 2.0 due to creating initial session...[0m
+[97;2;41mConnection, 8502568040:     	Connecting to DC 2.0 via tcp://149.154.167.41:443 main DC 2, via ipv4 using AbridgedStream => BufferedRawStream => DefaultStream [0m
+[33;1mDataCenterConnection, 8502568040: 	Handling auth key transition to ENCRYPTED in DC 2[0m
+[33;1mDataCenterConnection, 8502568040: 	Finished auth key transition to ENCRYPTED in DC 2[0m
+[33;1mFeedLoop, 8502568040:       	Resumed update feed loop generic[0m
+[97;2;41mConnection, 8502568040:     	Connected to DC 2.0 via tcp://149.154.167.41:443 main DC 2, via ipv4 using AbridgedStream => BufferedRawStream => DefaultStream![0m
+[33;1mDialogHandler, 8502568040:  	Getting dialogs...[0m
+[97;1;41mMinDatabase, 8502568040:    	Found 14 pending contexts[0m
+[33;1mAPIWrapper, 8502568040:     	MadelineProto is ready![0m
+[33;1mLoop, 8502568040:           	Starting event loop[0m
+[33;1mLoop, 8502568040:           	Started update loop[0m
+[33;1mFeedLoop, 8502568040:       	Resumed update feed loop generic[0m
+[33;1mFeedLoop, 8502568040:       	Resumed update feed loop generic[0m
+[33;1mSessionPaths, 8502568040:   	Waiting for exclusive lock of /Users/w/Desktop/Projects/TelegramListener/backend/sessions/acc_998772830509.madeline/safe.php.lock...[0m
+[33;1mSessionPaths, 8502568040:   	Got exclusive lock of /Users/w/Desktop/Projects/TelegramListener/backend/sessions/acc_998772830509.madeline/safe.php.lock...[0m
+[33;1mSessionPaths, 8502568040:   	Waiting for exclusive lock of /Users/w/Desktop/Projects/TelegramListener/backend/sessions/acc_998772830509.madeline/lightState.php.lock...[0m
+[33;1mSessionPaths, 8502568040:   	Got exclusive lock of /Users/w/Desktop/Projects/TelegramListener/backend/sessions/acc_998772830509.madeline/lightState.php.lock...[0m
+[33;1mAPIWrapper, 8502568040:     	Saved session![0m
+[33;1mFeedLoop, 8502568040:       	Resumed update feed loop generic[0m
+[33;1mSessionPaths, 8502568040:   	Waiting for exclusive lock of /Users/w/Desktop/Projects/TelegramListener/backend/sessions/acc_998772830509.madeline/safe.php.lock...[0m
+[33;1mSessionPaths, 8502568040:   	Got exclusive lock of /Users/w/Desktop/Projects/TelegramListener/backend/sessions/acc_998772830509.madeline/safe.php.lock...[0m
+[33;1mSessionPaths, 8502568040:   	Waiting for exclusive lock of /Users/w/Desktop/Projects/TelegramListener/backend/sessions/acc_998772830509.madeline/lightState.php.lock...[0m
+[33;1mSessionPaths, 8502568040:   	Got exclusive lock of /Users/w/Desktop/Projects/TelegramListener/backend/sessions/acc_998772830509.madeline/lightState.php.lock...[0m
+[33;1mAPIWrapper, 8502568040:     	Saved session![0m
+[33;1mFeedLoop, 8502568040:       	Resumed update feed loop generic[0m
+[33;1mSessionPaths, 8502568040:   	Waiting for exclusive lock of /Users/w/Desktop/Projects/TelegramListener/backend/sessions/acc_998772830509.madeline/safe.php.lock...[0m
+[33;1mSessionPaths, 8502568040:   	Got exclusive lock of /Users/w/Desktop/Projects/TelegramListener/backend/sessions/acc_998772830509.madeline/safe.php.lock...[0m
+[33;1mSessionPaths, 8502568040:   	Waiting for exclusive lock of /Users/w/Desktop/Projects/TelegramListener/backend/sessions/acc_998772830509.madeline/lightState.php.lock...[0m
+[33;1mSessionPaths, 8502568040:   	Got exclusive lock of /Users/w/Desktop/Projects/TelegramListener/backend/sessions/acc_998772830509.madeline/lightState.php.lock...[0m
+[33;1mAPIWrapper, 8502568040:     	Saved session![0m
+[33;1mFeedLoop, 8502568040:       	Resumed update feed loop generic[0m
+[33;1mSessionPaths, 8502568040:   	Waiting for exclusive lock of /Users/w/Desktop/Projects/TelegramListener/backend/sessions/acc_998772830509.madeline/safe.php.lock...[0m
+[33;1mSessionPaths, 8502568040:   	Got exclusive lock of /Users/w/Desktop/Projects/TelegramListener/backend/sessions/acc_998772830509.madeline/safe.php.lock...[0m
+[33;1mSessionPaths, 8502568040:   	Waiting for exclusive lock of /Users/w/Desktop/Projects/TelegramListener/backend/sessions/acc_998772830509.madeline/lightState.php.lock...[0m
+[33;1mSessionPaths, 8502568040:   	Got exclusive lock of /Users/w/Desktop/Projects/TelegramListener/backend/sessions/acc_998772830509.madeline/lightState.php.lock...[0m
+[33;1mAPIWrapper, 8502568040:     	Saved session![0m
+[33;1mSessionPaths, 8502568040:   	Waiting for exclusive lock of /Users/w/Desktop/Projects/TelegramListener/backend/sessions/acc_998772830509.madeline/safe.php.lock...[0m
+[33;1mSessionPaths, 8502568040:   	Got exclusive lock of /Users/w/Desktop/Projects/TelegramListener/backend/sessions/acc_998772830509.madeline/safe.php.lock...[0m
+[33;1mSessionPaths, 8502568040:   	Waiting for exclusive lock of /Users/w/Desktop/Projects/TelegramListener/backend/sessions/acc_998772830509.madeline/lightState.php.lock...[0m
+[33;1mSessionPaths, 8502568040:   	Got exclusive lock of /Users/w/Desktop/Projects/TelegramListener/backend/sessions/acc_998772830509.madeline/lightState.php.lock...[0m
+[33;1mAPIWrapper, 8502568040:     	Saved session![0m
+[33;1mFeedLoop, 8502568040:       	Resumed update feed loop generic[0m
+[33;1mSessionPaths, 8502568040:   	Waiting for exclusive lock of /Users/w/Desktop/Projects/TelegramListener/backend/sessions/acc_998772830509.madeline/safe.php.lock...[0m
+[33;1mSessionPaths, 8502568040:   	Got exclusive lock of /Users/w/Desktop/Projects/TelegramListener/backend/sessions/acc_998772830509.madeline/safe.php.lock...[0m
+[33;1mSessionPaths, 8502568040:   	Waiting for exclusive lock of /Users/w/Desktop/Projects/TelegramListener/backend/sessions/acc_998772830509.madeline/lightState.php.lock...[0m
+[33;1mSessionPaths, 8502568040:   	Got exclusive lock of /Users/w/Desktop/Projects/TelegramListener/backend/sessions/acc_998772830509.madeline/lightState.php.lock...[0m
+[33;1mAPIWrapper, 8502568040:     	Saved session![0m
+[33;1mFeedLoop, 8502568040:       	Resumed update feed loop generic[0m
+[33;1mFeedLoop, 8502568040:       	Resumed update feed loop generic[0m
+[33;1mSessionPaths, 8502568040:   	Waiting for exclusive lock of /Users/w/Desktop/Projects/TelegramListener/backend/sessions/acc_998772830509.madeline/safe.php.lock...[0m
+[33;1mSessionPaths, 8502568040:   	Got exclusive lock of /Users/w/Desktop/Projects/TelegramListener/backend/sessions/acc_998772830509.madeline/safe.php.lock...[0m
+[33;1mSessionPaths, 8502568040:   	Waiting for exclusive lock of /Users/w/Desktop/Projects/TelegramListener/backend/sessions/acc_998772830509.madeline/lightState.php.lock...[0m
+[33;1mSessionPaths, 8502568040:   	Got exclusive lock of /Users/w/Desktop/Projects/TelegramListener/backend/sessions/acc_998772830509.madeline/lightState.php.lock...[0m
+[33;1mAPIWrapper, 8502568040:     	Saved session![0m
+[33;1mFeedLoop, 8502568040:       	Resumed update feed loop generic[0m
+[33;1mFeedLoop, 8502568040:       	Resumed update feed loop generic[0m
+[33;1mFeedLoop, 8502568040:       	Resumed update feed loop generic[0m
+[33;1mFeedLoop, 8502568040:       	Resumed update feed loop generic[0m
+[33;1mFeedLoop, 8502568040:       	Resumed update feed loop generic[0m
+[33;1mSessionPaths, 8502568040:   	Waiting for exclusive lock of /Users/w/Desktop/Projects/TelegramListener/backend/sessions/acc_998772830509.madeline/safe.php.lock...[0m
+[33;1mSessionPaths, 8502568040:   	Got exclusive lock of /Users/w/Desktop/Projects/TelegramListener/backend/sessions/acc_998772830509.madeline/safe.php.lock...[0m
+[33;1mSessionPaths, 8502568040:   	Waiting for exclusive lock of /Users/w/Desktop/Projects/TelegramListener/backend/sessions/acc_998772830509.madeline/lightState.php.lock...[0m
+[33;1mSessionPaths, 8502568040:   	Got exclusive lock of /Users/w/Desktop/Projects/TelegramListener/backend/sessions/acc_998772830509.madeline/lightState.php.lock...[0m
+[33;1mAPIWrapper, 8502568040:     	Saved session![0m
+[33;1mFeedLoop, 8502568040:       	Resumed update feed loop generic[0m
+[33;1mSessionPaths, 8502568040:   	Waiting for exclusive lock of /Users/w/Desktop/Projects/TelegramListener/backend/sessions/acc_998772830509.madeline/safe.php.lock...[0m
+[33;1mSessionPaths, 8502568040:   	Got exclusive lock of /Users/w/Desktop/Projects/TelegramListener/backend/sessions/acc_998772830509.madeline/safe.php.lock...[0m
+[33;1mSessionPaths, 8502568040:   	Waiting for exclusive lock of /Users/w/Desktop/Projects/TelegramListener/backend/sessions/acc_998772830509.madeline/lightState.php.lock...[0m
+[33;1mSessionPaths, 8502568040:   	Got exclusive lock of /Users/w/Desktop/Projects/TelegramListener/backend/sessions/acc_998772830509.madeline/lightState.php.lock...[0m
+[33;1mAPIWrapper, 8502568040:     	Saved session![0m
+[33;1mSessionPaths, 8502568040:   	Waiting for exclusive lock of /Users/w/Desktop/Projects/TelegramListener/backend/sessions/acc_998772830509.madeline/safe.php.lock...[0m
+[33;1mSessionPaths, 8502568040:   	Got exclusive lock of /Users/w/Desktop/Projects/TelegramListener/backend/sessions/acc_998772830509.madeline/safe.php.lock...[0m
+[33;1mSessionPaths, 8502568040:   	Waiting for exclusive lock of /Users/w/Desktop/Projects/TelegramListener/backend/sessions/acc_998772830509.madeline/lightState.php.lock...[0m
+[33;1mSessionPaths, 8502568040:   	Got exclusive lock of /Users/w/Desktop/Projects/TelegramListener/backend/sessions/acc_998772830509.madeline/lightState.php.lock...[0m
+[33;1mAPIWrapper, 8502568040:     	Saved session![0m
+[33;1mFeedLoop, 8502568040:       	Resumed update feed loop generic[0m
+[33;1mFeedLoop, 8502568040:       	Resumed update feed loop generic[0m
+[33;1mSessionPaths, 8502568040:   	Waiting for exclusive lock of /Users/w/Desktop/Projects/TelegramListener/backend/sessions/acc_998772830509.madeline/safe.php.lock...[0m
+[33;1mSessionPaths, 8502568040:   	Got exclusive lock of /Users/w/Desktop/Projects/TelegramListener/backend/sessions/acc_998772830509.madeline/safe.php.lock...[0m
+[33;1mSessionPaths, 8502568040:   	Waiting for exclusive lock of /Users/w/Desktop/Projects/TelegramListener/backend/sessions/acc_998772830509.madeline/lightState.php.lock...[0m
+[33;1mSessionPaths, 8502568040:   	Got exclusive lock of /Users/w/Desktop/Projects/TelegramListener/backend/sessions/acc_998772830509.madeline/lightState.php.lock...[0m
+[33;1mAPIWrapper, 8502568040:     	Saved session![0m
+[33;1mSessionPaths, 8502568040:   	Waiting for exclusive lock of /Users/w/Desktop/Projects/TelegramListener/backend/sessions/acc_998772830509.madeline/safe.php.lock...[0m
+[33;1mSessionPaths, 8502568040:   	Got exclusive lock of /Users/w/Desktop/Projects/TelegramListener/backend/sessions/acc_998772830509.madeline/safe.php.lock...[0m
+[33;1mSessionPaths, 8502568040:   	Waiting for exclusive lock of /Users/w/Desktop/Projects/TelegramListener/backend/sessions/acc_998772830509.madeline/lightState.php.lock...[0m
+[33;1mSessionPaths, 8502568040:   	Got exclusive lock of /Users/w/Desktop/Projects/TelegramListener/backend/sessions/acc_998772830509.madeline/lightState.php.lock...[0m
+[33;1mAPIWrapper, 8502568040:     	Saved session![0m
+[33;1mSessionPaths, 8502568040:   	Waiting for exclusive lock of /Users/w/Desktop/Projects/TelegramListener/backend/sessions/acc_998772830509.madeline/safe.php.lock...[0m
+[33;1mSessionPaths, 8502568040:   	Got exclusive lock of /Users/w/Desktop/Projects/TelegramListener/backend/sessions/acc_998772830509.madeline/safe.php.lock...[0m
+[33;1mSessionPaths, 8502568040:   	Waiting for exclusive lock of /Users/w/Desktop/Projects/TelegramListener/backend/sessions/acc_998772830509.madeline/lightState.php.lock...[0m
+[33;1mSessionPaths, 8502568040:   	Got exclusive lock of /Users/w/Desktop/Projects/TelegramListener/backend/sessions/acc_998772830509.madeline/lightState.php.lock...[0m
+[33;1mAPIWrapper, 8502568040:     	Saved session![0m
+[33;1mSessionPaths, 8502568040:   	Waiting for exclusive lock of /Users/w/Desktop/Projects/TelegramListener/backend/sessions/acc_998772830509.madeline/safe.php.lock...[0m
+[33;1mSessionPaths, 8502568040:   	Got exclusive lock of /Users/w/Desktop/Projects/TelegramListener/backend/sessions/acc_998772830509.madeline/safe.php.lock...[0m
+[33;1mSessionPaths, 8502568040:   	Waiting for exclusive lock of /Users/w/Desktop/Projects/TelegramListener/backend/sessions/acc_998772830509.madeline/lightState.php.lock...[0m
+[33;1mSessionPaths, 8502568040:   	Got exclusive lock of /Users/w/Desktop/Projects/TelegramListener/backend/sessions/acc_998772830509.madeline/lightState.php.lock...[0m
+[33;1mAPIWrapper, 8502568040:     	Saved session![0m
+[33;1mSessionPaths, 8502568040:   	Waiting for exclusive lock of /Users/w/Desktop/Projects/TelegramListener/backend/sessions/acc_998772830509.madeline/safe.php.lock...[0m
+[33;1mSessionPaths, 8502568040:   	Got exclusive lock of /Users/w/Desktop/Projects/TelegramListener/backend/sessions/acc_998772830509.madeline/safe.php.lock...[0m
+[33;1mSessionPaths, 8502568040:   	Waiting for exclusive lock of /Users/w/Desktop/Projects/TelegramListener/backend/sessions/acc_998772830509.madeline/lightState.php.lock...[0m
+[33;1mSessionPaths, 8502568040:   	Got exclusive lock of /Users/w/Desktop/Projects/TelegramListener/backend/sessions/acc_998772830509.madeline/lightState.php.lock...[0m
+[33;1mAPIWrapper, 8502568040:     	Saved session![0m
+[33;1mFeedLoop, 8502568040:       	Resumed update feed loop generic[0m
+[33;1mSessionPaths, 8502568040:   	Waiting for exclusive lock of /Users/w/Desktop/Projects/TelegramListener/backend/sessions/acc_998772830509.madeline/safe.php.lock...[0m
+[33;1mSessionPaths, 8502568040:   	Got exclusive lock of /Users/w/Desktop/Projects/TelegramListener/backend/sessions/acc_998772830509.madeline/safe.php.lock...[0m
+[33;1mSessionPaths, 8502568040:   	Waiting for exclusive lock of /Users/w/Desktop/Projects/TelegramListener/backend/sessions/acc_998772830509.madeline/lightState.php.lock...[0m
+[33;1mSessionPaths, 8502568040:   	Got exclusive lock of /Users/w/Desktop/Projects/TelegramListener/backend/sessions/acc_998772830509.madeline/lightState.php.lock...[0m
+[33;1mAPIWrapper, 8502568040:     	Saved session![0m
+[33;1mFeedLoop, 8502568040:       	Resumed update feed loop generic[0m
+[33;1mFeedLoop, 8502568040:       	Resumed update feed loop generic[0m
+[33;1mFeedLoop, 8502568040:       	Resumed update feed loop generic[0m
+[31;1;47mException, 8502568040:      	Amp\SignalException: SIGINT received in /Users/w/Desktop/Projects/TelegramListener/backend/vendor/danog/madelineproto/src/Magic.php:306
+Stack trace:
+#0 /Users/w/Desktop/Projects/TelegramListener/backend/vendor/revolt/event-loop/src/EventLoop/Internal/AbstractDriver.php(625): danog\MadelineProto\Magic::{closure:danog\MadelineProto\Magic::start():302}('a', 2)
+#1 [internal function]: Revolt\EventLoop\Internal\AbstractDriver->{closure:Revolt\EventLoop\Internal\AbstractDriver::createCallbackFiber():593}()
+#2 /Users/w/Desktop/Projects/TelegramListener/backend/vendor/revolt/event-loop/src/EventLoop/Internal/AbstractDriver.php(525): Fiber->resume()
+#3 /Users/w/Desktop/Projects/TelegramListener/backend/vendor/revolt/event-loop/src/EventLoop/Internal/AbstractDriver.php(586): Revolt\EventLoop\Internal\AbstractDriver->invokeCallbacks()
+#4 [internal function]: Revolt\EventLoop\Internal\AbstractDriver->{closure:Revolt\EventLoop\Internal\AbstractDriver::createLoopFiber():566}()
+#5 /Users/w/Desktop/Projects/TelegramListener/backend/vendor/revolt/event-loop/src/EventLoop/Internal/AbstractDriver.php(96): Fiber->resume()
+#6 /Users/w/Desktop/Projects/TelegramListener/backend/vendor/revolt/event-loop/src/EventLoop/Internal/DriverSuspension.php(119): Revolt\EventLoop\Internal\AbstractDriver->{closure:Revolt\EventLoop\Internal\AbstractDriver::__construct():90}()
+#7 /Users/w/Desktop/Projects/TelegramListener/backend/vendor/amphp/amp/src/Future.php(251): Revolt\EventLoop\Internal\DriverSuspension->suspend()
+#8 /Users/w/Desktop/Projects/TelegramListener/backend/vendor/danog/madelineproto/src/Wrappers/Loop.php(107): Amp\Future->await()
+#9 /Users/w/Desktop/Projects/TelegramListener/backend/vendor/danog/madelineproto/src/AbstractAPI.php(86): danog\MadelineProto\MTProto->loop()
+#10 /Users/w/Desktop/Projects/TelegramListener/backend/vendor/danog/madelineproto/src/AbstractAPI.php(67): danog\MadelineProto\AbstractAPI->startAndLoopLogic('App\\Handlers\\Te...', true)
+#11 /Users/w/Desktop/Projects/TelegramListener/backend/vendor/danog/madelineproto/src/EventHandler.php(160): danog\MadelineProto\AbstractAPI->startAndLoopInternal('App\\Handlers\\Te...')
+#12 /Users/w/Desktop/Projects/TelegramListener/backend/start.php(77): danog\MadelineProto\EventHandler::startAndLoop('/Users/w/Deskto...', Object(danog\MadelineProto\Settings\Metrics))
+#13 {main}
+
+Next Revolt\EventLoop\UncaughtThrowable: Uncaught Amp\SignalException thrown in event loop error handler danog\MadelineProto\AbstractAPI::{closure:danog\MadelineProto\AbstractAPI::startAndLoopInternal():42} defined in /Users/w/Desktop/Projects/TelegramListener/backend/vendor/danog/madelineproto/src/AbstractAPI.php:42: SIGINT received in /Users/w/Desktop/Projects/TelegramListener/backend/vendor/revolt/event-loop/src/EventLoop/UncaughtThrowable.php:22
+Stack trace:
+#0 /Users/w/Desktop/Projects/TelegramListener/backend/vendor/revolt/event-loop/src/EventLoop/Internal/AbstractDriver.php(665): Revolt\EventLoop\UncaughtThrowable::throwingErrorHandler(Object(Closure), Object(Amp\SignalException))
+#1 /Users/w/Desktop/Projects/TelegramListener/backend/vendor/revolt/event-loop/src/EventLoop/Internal/DriverSuspension.php(129): Revolt\EventLoop\Internal\AbstractDriver::{closure:{closure:Revolt\EventLoop\Internal\AbstractDriver::createErrorCallback():659}:663}()
+#2 /Users/w/Desktop/Projects/TelegramListener/backend/vendor/amphp/amp/src/Future.php(251): Revolt\EventLoop\Internal\DriverSuspension->suspend()
+#3 /Users/w/Desktop/Projects/TelegramListener/backend/vendor/danog/madelineproto/src/Wrappers/Loop.php(107): Amp\Future->await()
+#4 /Users/w/Desktop/Projects/TelegramListener/backend/vendor/danog/madelineproto/src/AbstractAPI.php(86): danog\MadelineProto\MTProto->loop()
+#5 /Users/w/Desktop/Projects/TelegramListener/backend/vendor/danog/madelineproto/src/AbstractAPI.php(67): danog\MadelineProto\AbstractAPI->startAndLoopLogic('App\\Handlers\\Te...', true)
+#6 /Users/w/Desktop/Projects/TelegramListener/backend/vendor/danog/madelineproto/src/EventHandler.php(160): danog\MadelineProto\AbstractAPI->startAndLoopInternal('App\\Handlers\\Te...')
+#7 /Users/w/Desktop/Projects/TelegramListener/backend/start.php(77): danog\MadelineProto\EventHandler::startAndLoop('/Users/w/Deskto...', Object(danog\MadelineProto\Settings\Metrics))
+#8 {main}[0m
+[33;1mMTProto, 8502568040:        	Prompting final serialization (SHUTDOWN)...[0m
+[33;1mSessionPaths, 8502568040:   	Waiting for exclusive lock of /Users/w/Desktop/Projects/TelegramListener/backend/sessions/acc_998772830509.madeline/safe.php.lock...[0m
+[33;1mSessionPaths, 8502568040:   	Got exclusive lock of /Users/w/Desktop/Projects/TelegramListener/backend/sessions/acc_998772830509.madeline/safe.php.lock...[0m
+[33;1mSessionPaths, 8502568040:   	Waiting for exclusive lock of /Users/w/Desktop/Projects/TelegramListener/backend/sessions/acc_998772830509.madeline/lightState.php.lock...[0m
+[33;1mSessionPaths, 8502568040:   	Got exclusive lock of /Users/w/Desktop/Projects/TelegramListener/backend/sessions/acc_998772830509.madeline/lightState.php.lock...[0m
+[33;1mAPIWrapper, 8502568040:     	Saved session![0m
+[33;1mMTProto, 8502568040:        	Done final serialization (SHUTDOWN)![0m
+[33;1mMTProto, 8502568040:        	Shutting down MadelineProto (MTProto)[0m
+[33;1mMTProto, 8502568040:        	Will unreference instance[0m
+[33;1mDataCenterConnection, 8502568040: 	Disconnecting from shared DC 2[0m
+[33;1mConnection, 8502568040:     	Disconnecting from DC 2.0[0m
+[33;1mDataCenterConnection, 8502568040: 	Backed up  from DC 2.0[0m
+[33;1mConnection, 8502568040:     	Disconnected from DC 2.0[0m
+[33;1mDataCenterConnection, 8502568040: 	Backed up 0, added to 0 existing messages) from DC 2[0m
+[33;1mMTProto, 8502568040:        	Unreferenced instance[0m
+[33;1mMTProto, 8502568040:        	Successfully destroyed MadelineProto[0m
+[37;1;45mLogger:         	MadelineProto 8.7.0[0m
+[37;1;45mLogger:         	Copyright (C) 2016-2026 Daniil Gentili[0m
+[37;1;45mLogger:         	Licensed under AGPLv3[0m
+[37;1;45mLogger:         	https://github.com/danog/MadelineProto[0m
+[37;1;44mLogger:         	MadelineProto can be translated in your language (current translation progress: 0%), go to https://weblate.madelineproto.xyz to contribute with the translation![0m
+[33;1mSerialization:  	Got exclusive session lock![0m
+[97;2;41mDataCenter, 8502568040:     	Connecting to DC 2[0m
+[33;1mDataCenterConnection, 8502568040: 	Restoring 0 messages to DC 2[0m
+[97;2;41mSession, 8502568040:        	Resetting session in DC 2.0 due to creating initial session...[0m
+[97;2;41mConnection, 8502568040:     	Connecting to DC 2.0 via tcp://149.154.167.41:443 main DC 2, via ipv4 using AbridgedStream => BufferedRawStream => DefaultStream [0m
+[33;1mDataCenterConnection, 8502568040: 	Handling auth key transition to ENCRYPTED in DC 2[0m
+[33;1mDataCenterConnection, 8502568040: 	Finished auth key transition to ENCRYPTED in DC 2[0m
+[33;1mFeedLoop, 8502568040:       	Resumed update feed loop generic[0m
+[97;2;41mConnection, 8502568040:     	Connected to DC 2.0 via tcp://149.154.167.41:443 main DC 2, via ipv4 using AbridgedStream => BufferedRawStream => DefaultStream![0m
+[33;1mDialogHandler, 8502568040:  	Getting dialogs...[0m
+[97;1;41mMinDatabase, 8502568040:    	Found 14 pending contexts[0m
+[33;1mAPIWrapper, 8502568040:     	MadelineProto is ready![0m
+[33;1mLoop, 8502568040:           	Starting event loop[0m
+[33;1mLoop, 8502568040:           	Started update loop[0m
+[33;1mFeedLoop, 8502568040:       	Resumed update feed loop generic[0m
+[33;1mFeedLoop, 8502568040:       	Resumed update feed loop generic[0m
+[33;1mFeedLoop, 8502568040:       	Resumed update feed loop generic[0m
+[33;1mFeedLoop, 8502568040:       	Resumed update feed loop generic[0m
+[33;1mSessionPaths, 8502568040:   	Waiting for exclusive lock of /Users/w/Desktop/Projects/TelegramListener/backend/sessions/acc_998772830509.madeline/safe.php.lock...[0m
+[33;1mSessionPaths, 8502568040:   	Got exclusive lock of /Users/w/Desktop/Projects/TelegramListener/backend/sessions/acc_998772830509.madeline/safe.php.lock...[0m
+[33;1mSessionPaths, 8502568040:   	Waiting for exclusive lock of /Users/w/Desktop/Projects/TelegramListener/backend/sessions/acc_998772830509.madeline/lightState.php.lock...[0m
+[33;1mSessionPaths, 8502568040:   	Got exclusive lock of /Users/w/Desktop/Projects/TelegramListener/backend/sessions/acc_998772830509.madeline/lightState.php.lock...[0m
+[33;1mAPIWrapper, 8502568040:     	Saved session![0m
+[33;1mSessionPaths, 8502568040:   	Waiting for exclusive lock of /Users/w/Desktop/Projects/TelegramListener/backend/sessions/acc_998772830509.madeline/safe.php.lock...[0m
+[33;1mSessionPaths, 8502568040:   	Got exclusive lock of /Users/w/Desktop/Projects/TelegramListener/backend/sessions/acc_998772830509.madeline/safe.php.lock...[0m
+[33;1mSessionPaths, 8502568040:   	Waiting for exclusive lock of /Users/w/Desktop/Projects/TelegramListener/backend/sessions/acc_998772830509.madeline/lightState.php.lock...[0m
+[33;1mSessionPaths, 8502568040:   	Got exclusive lock of /Users/w/Desktop/Projects/TelegramListener/backend/sessions/acc_998772830509.madeline/lightState.php.lock...[0m
+[33;1mAPIWrapper, 8502568040:     	Saved session![0m
+[33;1mFeedLoop, 8502568040:       	Resumed update feed loop generic[0m
+[33;1mFeedLoop, 8502568040:       	Resumed update feed loop generic[0m
+[33;1mSessionPaths, 8502568040:   	Waiting for exclusive lock of /Users/w/Desktop/Projects/TelegramListener/backend/sessions/acc_998772830509.madeline/safe.php.lock...[0m
+[33;1mSessionPaths, 8502568040:   	Got exclusive lock of /Users/w/Desktop/Projects/TelegramListener/backend/sessions/acc_998772830509.madeline/safe.php.lock...[0m
+[33;1mSessionPaths, 8502568040:   	Waiting for exclusive lock of /Users/w/Desktop/Projects/TelegramListener/backend/sessions/acc_998772830509.madeline/lightState.php.lock...[0m
+[33;1mSessionPaths, 8502568040:   	Got exclusive lock of /Users/w/Desktop/Projects/TelegramListener/backend/sessions/acc_998772830509.madeline/lightState.php.lock...[0m
+[33;1mAPIWrapper, 8502568040:     	Saved session![0m
+[33;1mSessionPaths, 8502568040:   	Waiting for exclusive lock of /Users/w/Desktop/Projects/TelegramListener/backend/sessions/acc_998772830509.madeline/safe.php.lock...[0m
+[33;1mSessionPaths, 8502568040:   	Got exclusive lock of /Users/w/Desktop/Projects/TelegramListener/backend/sessions/acc_998772830509.madeline/safe.php.lock...[0m
+[33;1mSessionPaths, 8502568040:   	Waiting for exclusive lock of /Users/w/Desktop/Projects/TelegramListener/backend/sessions/acc_998772830509.madeline/lightState.php.lock...[0m
+[33;1mSessionPaths, 8502568040:   	Got exclusive lock of /Users/w/Desktop/Projects/TelegramListener/backend/sessions/acc_998772830509.madeline/lightState.php.lock...[0m
+[33;1mAPIWrapper, 8502568040:     	Saved session![0m
+[31;1;47mException, 8502568040:      	Amp\SignalException: SIGTERM received in /Users/w/Desktop/Projects/TelegramListener/backend/vendor/danog/madelineproto/src/Magic.php:312
+Stack trace:
+#0 /Users/w/Desktop/Projects/TelegramListener/backend/vendor/revolt/event-loop/src/EventLoop/Internal/AbstractDriver.php(625): danog\MadelineProto\Magic::{closure:danog\MadelineProto\Magic::start():308}('b', 15)
+#1 [internal function]: Revolt\EventLoop\Internal\AbstractDriver->{closure:Revolt\EventLoop\Internal\AbstractDriver::createCallbackFiber():593}()
+#2 /Users/w/Desktop/Projects/TelegramListener/backend/vendor/revolt/event-loop/src/EventLoop/Internal/AbstractDriver.php(525): Fiber->resume()
+#3 /Users/w/Desktop/Projects/TelegramListener/backend/vendor/revolt/event-loop/src/EventLoop/Internal/AbstractDriver.php(586): Revolt\EventLoop\Internal\AbstractDriver->invokeCallbacks()
+#4 [internal function]: Revolt\EventLoop\Internal\AbstractDriver->{closure:Revolt\EventLoop\Internal\AbstractDriver::createLoopFiber():566}()
+#5 /Users/w/Desktop/Projects/TelegramListener/backend/vendor/revolt/event-loop/src/EventLoop/Internal/AbstractDriver.php(96): Fiber->resume()
+#6 /Users/w/Desktop/Projects/TelegramListener/backend/vendor/revolt/event-loop/src/EventLoop/Internal/DriverSuspension.php(119): Revolt\EventLoop\Internal\AbstractDriver->{closure:Revolt\EventLoop\Internal\AbstractDriver::__construct():90}()
+#7 /Users/w/Desktop/Projects/TelegramListener/backend/vendor/amphp/amp/src/Future.php(251): Revolt\EventLoop\Internal\DriverSuspension->suspend()
+#8 /Users/w/Desktop/Projects/TelegramListener/backend/vendor/danog/madelineproto/src/Wrappers/Loop.php(107): Amp\Future->await()
+#9 /Users/w/Desktop/Projects/TelegramListener/backend/vendor/danog/madelineproto/src/AbstractAPI.php(86): danog\MadelineProto\MTProto->loop()
+#10 /Users/w/Desktop/Projects/TelegramListener/backend/vendor/danog/madelineproto/src/AbstractAPI.php(67): danog\MadelineProto\AbstractAPI->startAndLoopLogic('App\\Handlers\\Te...', true)
+#11 /Users/w/Desktop/Projects/TelegramListener/backend/vendor/danog/madelineproto/src/EventHandler.php(160): danog\MadelineProto\AbstractAPI->startAndLoopInternal('App\\Handlers\\Te...')
+#12 /Users/w/Desktop/Projects/TelegramListener/backend/start.php(79): danog\MadelineProto\EventHandler::startAndLoop('/Users/w/Deskto...', Object(danog\MadelineProto\Settings\Metrics))
+#13 {main}
+
+Next Revolt\EventLoop\UncaughtThrowable: Uncaught Amp\SignalException thrown in event loop error handler danog\MadelineProto\AbstractAPI::{closure:danog\MadelineProto\AbstractAPI::startAndLoopInternal():42} defined in /Users/w/Desktop/Projects/TelegramListener/backend/vendor/danog/madelineproto/src/AbstractAPI.php:42: SIGTERM received in /Users/w/Desktop/Projects/TelegramListener/backend/vendor/revolt/event-loop/src/EventLoop/UncaughtThrowable.php:22
+Stack trace:
+#0 /Users/w/Desktop/Projects/TelegramListener/backend/vendor/revolt/event-loop/src/EventLoop/Internal/AbstractDriver.php(665): Revolt\EventLoop\UncaughtThrowable::throwingErrorHandler(Object(Closure), Object(Amp\SignalException))
+#1 /Users/w/Desktop/Projects/TelegramListener/backend/vendor/revolt/event-loop/src/EventLoop/Internal/DriverSuspension.php(129): Revolt\EventLoop\Internal\AbstractDriver::{closure:{closure:Revolt\EventLoop\Internal\AbstractDriver::createErrorCallback():659}:663}()
+#2 /Users/w/Desktop/Projects/TelegramListener/backend/vendor/amphp/amp/src/Future.php(251): Revolt\EventLoop\Internal\DriverSuspension->suspend()
+#3 /Users/w/Desktop/Projects/TelegramListener/backend/vendor/danog/madelineproto/src/Wrappers/Loop.php(107): Amp\Future->await()
+#4 /Users/w/Desktop/Projects/TelegramListener/backend/vendor/danog/madelineproto/src/AbstractAPI.php(86): danog\MadelineProto\MTProto->loop()
+#5 /Users/w/Desktop/Projects/TelegramListener/backend/vendor/danog/madelineproto/src/AbstractAPI.php(67): danog\MadelineProto\AbstractAPI->startAndLoopLogic('App\\Handlers\\Te...', true)
+#6 /Users/w/Desktop/Projects/TelegramListener/backend/vendor/danog/madelineproto/src/EventHandler.php(160): danog\MadelineProto\AbstractAPI->startAndLoopInternal('App\\Handlers\\Te...')
+#7 /Users/w/Desktop/Projects/TelegramListener/backend/start.php(79): danog\MadelineProto\EventHandler::startAndLoop('/Users/w/Deskto...', Object(danog\MadelineProto\Settings\Metrics))
+#8 {main}[0m
+[33;1mMTProto, 8502568040:        	Prompting final serialization (SHUTDOWN)...[0m
+[33;1mSessionPaths, 8502568040:   	Waiting for exclusive lock of /Users/w/Desktop/Projects/TelegramListener/backend/sessions/acc_998772830509.madeline/safe.php.lock...[0m
+[33;1mSessionPaths, 8502568040:   	Got exclusive lock of /Users/w/Desktop/Projects/TelegramListener/backend/sessions/acc_998772830509.madeline/safe.php.lock...[0m
+[33;1mSessionPaths, 8502568040:   	Waiting for exclusive lock of /Users/w/Desktop/Projects/TelegramListener/backend/sessions/acc_998772830509.madeline/lightState.php.lock...[0m
+[33;1mSessionPaths, 8502568040:   	Got exclusive lock of /Users/w/Desktop/Projects/TelegramListener/backend/sessions/acc_998772830509.madeline/lightState.php.lock...[0m
+[33;1mAPIWrapper, 8502568040:     	Saved session![0m
+[33;1mMTProto, 8502568040:        	Done final serialization (SHUTDOWN)![0m
+[33;1mMTProto, 8502568040:        	Shutting down MadelineProto (MTProto)[0m
+[33;1mMTProto, 8502568040:        	Will unreference instance[0m
+[33;1mDataCenterConnection, 8502568040: 	Disconnecting from shared DC 2[0m
+[33;1mConnection, 8502568040:     	Disconnecting from DC 2.0[0m
+[33;1mDataCenterConnection, 8502568040: 	Backed up  from DC 2.0[0m
+[33;1mConnection, 8502568040:     	Disconnected from DC 2.0[0m
+[33;1mDataCenterConnection, 8502568040: 	Backed up 0, added to 0 existing messages) from DC 2[0m
+[33;1mMTProto, 8502568040:        	Unreferenced instance[0m
+[33;1mMTProto, 8502568040:        	Successfully destroyed MadelineProto[0m
+Logger:         	MadelineProto 8.7.0
+Logger:         	Copyright (C) 2016-2026 Daniil Gentili
+Logger:         	Licensed under AGPLv3
+Logger:         	https://github.com/danog/MadelineProto
+Logger:         	MadelineProto can be translated in your language (current translation progress: 0%), go to https://weblate.madelineproto.xyz to contribute with the translation!
+Serialization:  	Got exclusive session lock!
+DataCenter, 8502568040:     	Connecting to DC 2
+DataCenterConnection, 8502568040: 	Restoring 0 messages to DC 2
+Session, 8502568040:        	Resetting session in DC 2.0 due to creating initial session...
+Connection, 8502568040:     	Connecting to DC 2.0 via tcp://149.154.167.41:443 main DC 2, via ipv4 using AbridgedStream => BufferedRawStream => DefaultStream 
+DataCenterConnection, 8502568040: 	Handling auth key transition to ENCRYPTED in DC 2
+DataCenterConnection, 8502568040: 	Finished auth key transition to ENCRYPTED in DC 2
+FeedLoop, 8502568040:       	Resumed update feed loop generic
+Connection, 8502568040:     	Connected to DC 2.0 via tcp://149.154.167.41:443 main DC 2, via ipv4 using AbridgedStream => BufferedRawStream => DefaultStream!
+DialogHandler, 8502568040:  	Getting dialogs...
+MinDatabase, 8502568040:    	Found 14 pending contexts
+APIWrapper, 8502568040:     	MadelineProto is ready!
+Loop, 8502568040:           	Starting event loop
+Loop, 8502568040:           	Started update loop
+Exception, 8502568040:      	Amp\SignalException: SIGTERM received in /Users/w/Desktop/Projects/TelegramListener/backend/vendor/danog/madelineproto/src/Magic.php:312
+Stack trace:
+#0 /Users/w/Desktop/Projects/TelegramListener/backend/vendor/revolt/event-loop/src/EventLoop/Internal/AbstractDriver.php(625): danog\MadelineProto\Magic::{closure:danog\MadelineProto\Magic::start():308}('b', 15)
+#1 [internal function]: Revolt\EventLoop\Internal\AbstractDriver->{closure:Revolt\EventLoop\Internal\AbstractDriver::createCallbackFiber():593}()
+#2 /Users/w/Desktop/Projects/TelegramListener/backend/vendor/revolt/event-loop/src/EventLoop/Internal/AbstractDriver.php(525): Fiber->resume()
+#3 /Users/w/Desktop/Projects/TelegramListener/backend/vendor/revolt/event-loop/src/EventLoop/Internal/AbstractDriver.php(586): Revolt\EventLoop\Internal\AbstractDriver->invokeCallbacks()
+#4 [internal function]: Revolt\EventLoop\Internal\AbstractDriver->{closure:Revolt\EventLoop\Internal\AbstractDriver::createLoopFiber():566}()
+#5 /Users/w/Desktop/Projects/TelegramListener/backend/vendor/revolt/event-loop/src/EventLoop/Internal/AbstractDriver.php(96): Fiber->resume()
+#6 /Users/w/Desktop/Projects/TelegramListener/backend/vendor/revolt/event-loop/src/EventLoop/Internal/DriverSuspension.php(119): Revolt\EventLoop\Internal\AbstractDriver->{closure:Revolt\EventLoop\Internal\AbstractDriver::__construct():90}()
+#7 /Users/w/Desktop/Projects/TelegramListener/backend/vendor/amphp/amp/src/Future.php(251): Revolt\EventLoop\Internal\DriverSuspension->suspend()
+#8 /Users/w/Desktop/Projects/TelegramListener/backend/vendor/danog/madelineproto/src/Wrappers/Loop.php(107): Amp\Future->await()
+#9 /Users/w/Desktop/Projects/TelegramListener/backend/vendor/danog/madelineproto/src/AbstractAPI.php(86): danog\MadelineProto\MTProto->loop()
+#10 /Users/w/Desktop/Projects/TelegramListener/backend/vendor/danog/madelineproto/src/AbstractAPI.php(67): danog\MadelineProto\AbstractAPI->startAndLoopLogic('App\\Handlers\\Te...', true)
+#11 /Users/w/Desktop/Projects/TelegramListener/backend/vendor/danog/madelineproto/src/EventHandler.php(160): danog\MadelineProto\AbstractAPI->startAndLoopInternal('App\\Handlers\\Te...')
+#12 /Users/w/Desktop/Projects/TelegramListener/backend/start.php(79): danog\MadelineProto\EventHandler::startAndLoop('/Users/w/Deskto...', Object(danog\MadelineProto\Settings\Metrics))
+#13 {main}
+
+Next Revolt\EventLoop\UncaughtThrowable: Uncaught Amp\SignalException thrown in event loop error handler danog\MadelineProto\AbstractAPI::{closure:danog\MadelineProto\AbstractAPI::startAndLoopInternal():42} defined in /Users/w/Desktop/Projects/TelegramListener/backend/vendor/danog/madelineproto/src/AbstractAPI.php:42: SIGTERM received in /Users/w/Desktop/Projects/TelegramListener/backend/vendor/revolt/event-loop/src/EventLoop/UncaughtThrowable.php:22
+Stack trace:
+#0 /Users/w/Desktop/Projects/TelegramListener/backend/vendor/revolt/event-loop/src/EventLoop/Internal/AbstractDriver.php(665): Revolt\EventLoop\UncaughtThrowable::throwingErrorHandler(Object(Closure), Object(Amp\SignalException))
+#1 /Users/w/Desktop/Projects/TelegramListener/backend/vendor/revolt/event-loop/src/EventLoop/Internal/DriverSuspension.php(129): Revolt\EventLoop\Internal\AbstractDriver::{closure:{closure:Revolt\EventLoop\Internal\AbstractDriver::createErrorCallback():659}:663}()
+#2 /Users/w/Desktop/Projects/TelegramListener/backend/vendor/amphp/amp/src/Future.php(251): Revolt\EventLoop\Internal\DriverSuspension->suspend()
+#3 /Users/w/Desktop/Projects/TelegramListener/backend/vendor/danog/madelineproto/src/Wrappers/Loop.php(107): Amp\Future->await()
+#4 /Users/w/Desktop/Projects/TelegramListener/backend/vendor/danog/madelineproto/src/AbstractAPI.php(86): danog\MadelineProto\MTProto->loop()
+#5 /Users/w/Desktop/Projects/TelegramListener/backend/vendor/danog/madelineproto/src/AbstractAPI.php(67): danog\MadelineProto\AbstractAPI->startAndLoopLogic('App\\Handlers\\Te...', true)
+#6 /Users/w/Desktop/Projects/TelegramListener/backend/vendor/danog/madelineproto/src/EventHandler.php(160): danog\MadelineProto\AbstractAPI->startAndLoopInternal('App\\Handlers\\Te...')
+#7 /Users/w/Desktop/Projects/TelegramListener/backend/start.php(79): danog\MadelineProto\EventHandler::startAndLoop('/Users/w/Deskto...', Object(danog\MadelineProto\Settings\Metrics))
+#8 {main}
+MTProto, 8502568040:        	Prompting final serialization (SHUTDOWN)...
+SessionPaths, 8502568040:   	Waiting for exclusive lock of /Users/w/Desktop/Projects/TelegramListener/backend/sessions/acc_998772830509.madeline/safe.php.lock...
+SessionPaths, 8502568040:   	Got exclusive lock of /Users/w/Desktop/Projects/TelegramListener/backend/sessions/acc_998772830509.madeline/safe.php.lock...
+SessionPaths, 8502568040:   	Waiting for exclusive lock of /Users/w/Desktop/Projects/TelegramListener/backend/sessions/acc_998772830509.madeline/lightState.php.lock...
+SessionPaths, 8502568040:   	Got exclusive lock of /Users/w/Desktop/Projects/TelegramListener/backend/sessions/acc_998772830509.madeline/lightState.php.lock...
+APIWrapper, 8502568040:     	Saved session!
+MTProto, 8502568040:        	Done final serialization (SHUTDOWN)!
+MTProto, 8502568040:        	Shutting down MadelineProto (MTProto)
+MTProto, 8502568040:        	Will unreference instance
+DataCenterConnection, 8502568040: 	Disconnecting from shared DC 2
+Connection, 8502568040:     	Disconnecting from DC 2.0
+DataCenterConnection, 8502568040: 	Backed up  from DC 2.0
+Connection, 8502568040:     	Disconnected from DC 2.0
+DataCenterConnection, 8502568040: 	Backed up 0, added to 0 existing messages) from DC 2
+MTProto, 8502568040:        	Unreferenced instance
+MTProto, 8502568040:        	Successfully destroyed MadelineProto
