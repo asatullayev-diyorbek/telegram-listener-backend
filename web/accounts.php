@@ -126,15 +126,39 @@ function handleStartAuth(): never
         }
     }
 
-    // Spawn auth worker in background
+    // Spawn auth worker in background.
+    //
+    // IMPORTANT: under PHP-FPM, PHP_BINARY points to the php-fpm binary, NOT
+    // the CLI php — running the worker with it does nothing (no code is sent).
+    // Use the configured CLI binary, falling back to a sane default.
     $worker  = escapeshellarg(dirname(__DIR__) . '/auth_worker.php');
     $slugArg = escapeshellarg($slug);
     $logFile = escapeshellarg(dirname(__DIR__) . "/storage/logs/auth-worker-{$slug}.log");
-    $php     = PHP_BINARY;
+    $php     = phpCliBinary();
 
-    exec("$php $worker --account=$slugArg > $logFile 2>&1 &");
+    // nohup + </dev/null fully detaches so php-fpm doesn't block on the child.
+    exec("nohup $php $worker --account=$slugArg < /dev/null > $logFile 2>&1 &");
 
     jsonOut(['ok' => true, 'slug' => $slug]);
+}
+
+function phpCliBinary(): string
+{
+    // Explicit override wins.
+    if (!empty($_ENV['PHP_CLI_BIN'])) {
+        return escapeshellarg($_ENV['PHP_CLI_BIN']);
+    }
+    // PHP_BINARY is the CLI php only when NOT running under FPM.
+    if (!str_contains(PHP_BINARY, 'fpm')) {
+        return escapeshellarg(PHP_BINARY);
+    }
+    // Under FPM: try common CLI locations, else rely on PATH.
+    foreach (['/usr/bin/php', '/usr/local/bin/php'] as $candidate) {
+        if (is_executable($candidate)) {
+            return escapeshellarg($candidate);
+        }
+    }
+    return 'php';
 }
 
 function handleAuthStatus(): never

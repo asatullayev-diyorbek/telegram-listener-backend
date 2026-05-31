@@ -79,7 +79,22 @@ while (true) {
         TelegramEventHandler::startAndLoop($config['telegram']['session'], $settings);
         break; // clean exit — should not normally happen
     } catch (\Throwable $e) {
-        $msg = $e->getMessage();
+        $msg   = $e->getMessage();
+        $class = $e::class;
+
+        // Termination signal (SIGTERM/SIGINT) — supervisor/run.sh asked us to
+        // stop. Exit cleanly without dumping a scary stack trace to the log.
+        if ($e instanceof \Amp\SignalException
+            || str_contains($class, 'SignalException')
+            || str_contains($msg, 'SIGTERM')
+            || str_contains($msg, 'SIGINT')
+        ) {
+            fwrite(STDERR, sprintf(
+                "[%s] To'xtatish signali qabul qilindi — chiqilmoqda.\n",
+                date('Y-m-d H:i:s'),
+            ));
+            exit(0);
+        }
 
         $isTransient =
             str_contains($msg, 'Timeout')              ||
